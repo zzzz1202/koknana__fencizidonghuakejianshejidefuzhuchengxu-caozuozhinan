@@ -47,4 +47,4 @@ $schema: Dialog
                 <ruby onclick="なりたい.play()"> <rb><u>なりたい</u></rb> <rt>na ri ta i　</rt> </ruby>
             </div>
 
-<audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
+            <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
