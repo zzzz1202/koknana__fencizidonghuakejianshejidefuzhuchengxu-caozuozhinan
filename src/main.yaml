@@ -31,7 +31,7 @@ $schema: Dialog
 
 
             <b>假名标注（振り仮名）：</b>
-        <div>		
+              <div>		
 	<ruby onclick="日本語.play()"><rb><u>日本語</u></rb><rt style="color:red">にほんご</rt></ruby>
 	<span onclick="が.play()"><u>が</u></span>
 	<ruby onclick="上手.play()"><rb><u>上手</u></rb><rt style="color:red">じょうず</rt></ruby>
