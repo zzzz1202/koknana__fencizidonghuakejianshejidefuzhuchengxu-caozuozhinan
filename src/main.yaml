@@ -124,7 +124,7 @@ $schema: Dialog
           for word_dict in word_dicts:
             sin_word = word_dict['surface']
 
-            audio_hidden += '<audio id="%s" src="https://dict.youdao.com/dictvoice?audio=%s&le=jp"</audio》\n' % (sin_word, sin_word)
+            audio_hidden += '<audio id="%s" src="https://dict.youdao.com/dictvoice?audio=%s&le=jp"</audio\n' % (sin_word, sin_word)
             words_click_u += '<u onclick="%s.play()">%s</u>\n' % (sin_word, sin_word)
           words_click_u += '</div>'
           print(audio_hidden + '\n' + words_click_u)
