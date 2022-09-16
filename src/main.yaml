@@ -167,7 +167,7 @@ $schema: Dialog
         谁: 若木娘
         说:      
         - |
-            接下来将展示的是【分词】(atilika-kuromoji)功能展示
+            接下来将展示的是【分词】（jpmarumaru）功能展示
     - 沙盒: 
         代码: |
             ### 示例2:
