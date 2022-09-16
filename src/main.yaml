@@ -236,7 +236,7 @@ $schema: Dialog
 
             for span in span_list:
                 audio_hidden += '   <audio id="%s" src="https://dict.youdao.com/dictvoice?audio=%s&le=jp"></audio>\n' % (span.text, span.text)
-      romaji_mark += '  <span><ruby onclick="%s.play()"> \n    <rb><u>%s</u></rb> <rt>%s</rt> \n  </ruby></span>\n' % (span.text, span.text, span['title'])
+        romaji_mark += '  <span><ruby onclick="%s.play()"> \n    <rb><u>%s</u></rb> <rt>%s</rt> \n  </ruby></span>\n' % (span.text, span.text, span['title'])
 
             tts_int = '<audio src="https://dict.youdao.com/dictvoice?audio=%s&le=jp" controls></audio>' % tts_word
 
