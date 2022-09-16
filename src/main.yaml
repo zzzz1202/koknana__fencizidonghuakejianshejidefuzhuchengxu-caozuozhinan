@@ -136,7 +136,8 @@ $schema: Dialog
           <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="将HTML输入此处" value=""/>     
            
            <button onclick="
-            
+            var mojiInput = document.getElementById('文字入力');
+            var mojiValue = mojiInput.value;
             document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';
             ">
             预览
