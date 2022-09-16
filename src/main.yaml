@@ -336,7 +336,7 @@ $schema: Dialog
                 words_click_u += '<u onclick="%s.play()">%s</u>\n' % (sin_word, sin_word)
           ```   
 
-    - 发言:
+    - 发言: 
         谁: 若木娘
         说:
         - 下面是生成上方HTML模板的代码。若想要自定义HTML模板或更改资料来源，你可自行修改下方代码。
