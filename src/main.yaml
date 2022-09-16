@@ -128,7 +128,6 @@ $schema: Dialog
         说:      
         - |
             下面是【示例1】的html源码(atilika-kuromoji)
-
         - |
           ```html
           ### 示例1: 
