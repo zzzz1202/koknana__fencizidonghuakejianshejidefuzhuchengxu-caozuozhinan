@@ -25,8 +25,8 @@ $schema: Dialog
           - ***若使用手机端，推荐打开横屏模式***
           
           <audio id="日本語" src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2"></audio>
-<audio id="が" src="https://dict.youdao.com/dictvoice?audio=が&le=jap&type=2"></audio>
-<audio id="上手" src="https://dict.youdao.com/dictvoice?audio=上手&le=jap&type=2"></audio>
+          <audio id="が" src="https://dict.youdao.com/dictvoice?audio=が&le=jap&type=2"></audio>
+    <audio id="上手" src="https://dict.youdao.com/dictvoice?audio=上手&le=jap&type=2"></audio>
 <audio id="に" src="https://dict.youdao.com/dictvoice?audio=に&le=jap&type=2"></audio>
 <audio id="なりたい" src="https://dict.youdao.com/dictvoice?audio=なりたい&le=jap&type=2"></audio>
 
