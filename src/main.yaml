@@ -307,8 +307,7 @@ $schema: Dialog
         说:      
         - |
             接下来将展示的是【分词1】(atilika-kuromoji)功能展示
-    - 沙盒: 
-        代码: |
+
         - 下面是【示例3】的html源码(atilika-kuromoji)
 
         - |
