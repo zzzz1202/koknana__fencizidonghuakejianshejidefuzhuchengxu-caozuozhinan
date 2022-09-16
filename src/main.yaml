@@ -100,28 +100,28 @@ $schema: Dialog
           import requests
           import pandas as pd
           from IPython.display import display, HTML
-            #你可以把下方示例句改为你想要分析的日语文本
-            txt = 'すみませんが、きょうはなんようびですか。'
+          #你可以把下方示例句改为你想要分析的日语文本
+          txt = 'すみませんが、きょうはなんようびですか。'
 
-            headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4758.102 Safari/537.36 Edg/98.0.1108.56'}
+          headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4758.102 Safari/537.36 Edg/98.0.1108.56'}
 
-            data = {
-              'text': txt,
-              'mode': '2'
-            }
+          data = {
+            'text': txt,
+            'mode': '2'
+          }
 
-            response = requests.post('https://www.atilika.org/kuromoji/rest/tokenizer/tokenize', headers=headers, data=data)
+          response = requests.post('https://www.atilika.org/kuromoji/rest/tokenizer/tokenize', headers=headers, data=data)
 
-            df_parsed = pd.DataFrame(response.json()['tokens'])
-            columns = {
-                'base': '原形', 
-                'pos': '词性', 
-                'pronunciation': '发音', 
-                'reading': '假名标注', 
-                'surface': '句中形式'
-                }
-            df_parsed.rename(columns=columns, inplace = True)
-            display(HTML(df_parsed[[i for i in columns.values()]].to_html()))
+          df_parsed = pd.DataFrame(response.json()['tokens'])
+          columns = {
+              'base': '原形', 
+              'pos': '词性', 
+              'pronunciation': '发音', 
+              'reading': '假名标注', 
+              'surface': '句中形式'
+              }
+          df_parsed.rename(columns=columns, inplace = True)
+          display(HTML(df_parsed[[i for i in columns.values()]].to_html()))
 
     - 发言:
         谁: 若木娘
