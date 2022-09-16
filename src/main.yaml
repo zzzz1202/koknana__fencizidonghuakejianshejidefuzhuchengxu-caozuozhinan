@@ -127,7 +127,7 @@ $schema: Dialog
             audio_hidden += '<audio id="%s" src="https://dict.youdao.com/dictvoice?audio=%s&le=jp"/>\n' % (sin_word, sin_word)
             words_click_u += '<u onclick="%s.play()">%s</u>\n' % (sin_word, sin_word)
           words_click_u += '</div>'
-          print(audio_hidden + '\' + words_click_u)
+          print(audio_hidden + '\n' + words_click_u)
 
     - 发言:
         谁: 若木娘
