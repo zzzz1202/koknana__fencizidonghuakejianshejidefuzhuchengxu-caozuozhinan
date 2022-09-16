@@ -98,7 +98,7 @@ $schema: Dialog
           - ***为了更好的效果，请使用电脑端学习***
           - ***若使用手机端，推荐打开横屏模式*** 
     - 沙盒: 
-      代码: |
+        代码: |
             import requests
             import pandas as pd
             from IPython.display import display, HTML
