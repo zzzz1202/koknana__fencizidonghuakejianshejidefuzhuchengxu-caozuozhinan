@@ -287,7 +287,7 @@ $schema: Dialog
                 audio_hidden += '<audio id="%s" src="https://dict.youdao.com/dictvoice?audio=%s&le=jp"/>\n' % (sin_word, sin_word)
                 words_click_u += '<u onclick="%s.play()">%s</u>\n' % (sin_word, sin_word)
 
-        - 下面是【示例1】的html源码(atilika-kuromoji)
+        - 下面是【示例】的html源码(atilika-kuromoji)
 
         - |
           ```html
