@@ -130,7 +130,7 @@ $schema: Dialog
           print(audio_hidden+words_click_u)
 
     - 发言:
-        谁: 
+        谁: 若木娘
         说:
           -             
 
