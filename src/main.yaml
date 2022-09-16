@@ -125,7 +125,8 @@ $schema: Dialog
             df_parsed.rename(columns=columns, inplace = True)
             display(HTML(df_parsed[[i for i in columns.values()]].to_html()))
 
-        - 下面是【示例1】的html源码(atilika-kuromoji)
+        - |
+        下面是【示例1】的html源码(atilika-kuromoji)
 
         - |
           ```html
