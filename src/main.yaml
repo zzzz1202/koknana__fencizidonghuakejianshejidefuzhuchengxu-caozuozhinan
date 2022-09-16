@@ -138,7 +138,7 @@ $schema: Dialog
            <button onclick="
             var mojiInput = document.getElementById('文字入力');
             var mojiValue = mojiInput.value;
-            document.getElementById('文字出力').innerHTML ="mojiValue;">
+            document.getElementById('文字出力').innerHTML = mojiValue;">
             预览
             </button>
             
