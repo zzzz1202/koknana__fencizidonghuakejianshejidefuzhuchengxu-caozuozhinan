@@ -141,9 +141,9 @@ $schema: Dialog
             document.getElementById('文字出力').innerHTML = mojiValue;">
             预览
             </button>
-            
-            <p id="文字出力"><em>点击预览 查看效果</em></p>
             </div>
+            <p id="文字出力"><em>点击预览 查看效果</em></p>
+            
 
     - 发言:
         谁: 若木娘
