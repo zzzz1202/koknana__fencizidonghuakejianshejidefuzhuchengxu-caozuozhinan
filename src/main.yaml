@@ -129,7 +129,10 @@ $schema: Dialog
           words_click_u += '</div>'
           print(audio_hidden+words_click_u)
 
-    -             
+    - 发言:
+        谁: 
+        说:
+          -             
 
     - 发言:
         谁: 若木娘
