@@ -63,7 +63,7 @@ $schema: Dialog
           <audio id="が" src="https://dict.youdao.com/dictvoice?audio=が&le=jap&type=2"></audio>
 <audio id="上手" src="https://dict.youdao.com/dictvoice?audio=上手&le=jap&type=2"></audio>
           <audio id="に" src="https://dict.youdao.com/dictvoice?audio=に&le=jap&type=2"></audio>
-      <audio id="なりたい" src="https://dict.youdao.com/dictvoice?audio=なりたい&le=jap&type=2"></audio>
+          <audio id="なりたい" src="https://dict.youdao.com/dictvoice?audio=なりたい&le=jap&type=2"></audio>
 
           <b>假名标注（振り仮名）：</b>
             <div>		
