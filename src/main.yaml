@@ -138,7 +138,7 @@ $schema: Dialog
            <button onclick="
             var mojiInput = document.getElementById('文字入力');
             var mojiValue = mojiInput.value;
-            document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';">
+            document.getElementById('文字出力').innerHTML =mojiValue + '</u></strong></p>';">
             预览
             </button>
             
