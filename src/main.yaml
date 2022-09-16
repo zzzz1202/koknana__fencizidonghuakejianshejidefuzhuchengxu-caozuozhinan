@@ -137,7 +137,7 @@ $schema: Dialog
            
            <button onclick="document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';">
 
-          <p id="もうｊ">
+          <p id="もうじ">
           
     - 发言:
         谁: 若木娘
