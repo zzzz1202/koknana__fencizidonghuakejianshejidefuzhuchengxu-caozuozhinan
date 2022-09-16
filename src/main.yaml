@@ -302,6 +302,13 @@ $schema: Dialog
                 audio_hidden += '<audio id="%s" src="https://dict.youdao.com/dictvoice?audio=%s&le=jp"/>\n' % (sin_word, sin_word)
                 words_click_u += '<u onclick="%s.play()">%s</u>\n' % (sin_word, sin_word)
 
+    - 发言:
+        谁: 若木娘
+        说:      
+        - |
+            接下来将展示的是【分词1】(atilika-kuromoji)功能展示
+    - 沙盒: 
+        代码: |
         - 下面是【示例3】的html源码(atilika-kuromoji)
 
         - |
