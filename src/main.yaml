@@ -87,7 +87,7 @@ $schema: Dialog
           ```
     - 沙盒:
         代码: |
-        import requests
+import requests
 
 headers = {
     'Accept': '*/*',
