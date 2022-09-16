@@ -225,7 +225,7 @@ $schema: Dialog
 
             data = {
             'mode': 'japanese',
-                'q': tts_word,
+            'q': tts_word,
             }
 
             response = requests.post('http://www.kawa.net/works/ajax/romanize/romanize.cgi', headers=headers, data=data, verify=False)
