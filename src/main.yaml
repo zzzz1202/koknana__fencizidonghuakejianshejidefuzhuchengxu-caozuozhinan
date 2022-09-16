@@ -39,7 +39,7 @@ $schema: Dialog
                 <span onclick="なりたい.play()"><u>なりたい</u></span>
             </div>
 
-          <b>罗马音标注（romaji）：</b>
+          <b>罗马音标注（romaji）: </b>
             <div>
                 <ruby onclick="日本語.play()"><rb><u>日本語</u></rb><rt style="color:red">ni ho n go</rt></ruby>
                 <ruby onclick="が.play()"> <rb><u>が</u></rb> <rt>ga</rt> </ruby>
