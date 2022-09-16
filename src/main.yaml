@@ -134,7 +134,6 @@ $schema: Dialog
         说:
         - |
           <textarea rows="4" cols="50">
-  在 runoob.com 您将学习如何制作一个网站。我们提供了所有 Web 开发免费教程。
   </textarea>
           <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="将HTML输入此处" value=""/>     
            <div>
