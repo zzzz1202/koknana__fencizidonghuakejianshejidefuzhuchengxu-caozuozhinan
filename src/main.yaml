@@ -133,7 +133,7 @@ $schema: Dialog
         谁: 若木娘
         说:
         - |
-          <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="ジ" value=""/>     
+          <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="" value=""/>     
            
            <button onclick="document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';">
 
