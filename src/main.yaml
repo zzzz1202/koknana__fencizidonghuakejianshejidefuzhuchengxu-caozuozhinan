@@ -166,37 +166,37 @@ $schema: Dialog
             - ***为了更好的效果，请使用电脑端学习***
             - ***若使用手机端，推荐打开横屏模式***
 
-import requests
-from bs4 import BeautifulSoup
+            import requests
+            from bs4 import BeautifulSoup
 
-tts_word = input('请输入逆向生成罗马音的日语文本：')
+            tts_word = input('请输入逆向生成罗马音的日语文本：')
 
-headers = {
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4758.102 Safari/537.36 Edg/98.0.1108.56',
-    'Origin': 'http://www.kawa.net',
-    'Referer': 'http://www.kawa.net/works/ajax/romanize/japanese.html',
-}
+            headers = {
+                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4758.102 Safari/537.36 Edg/98.0.1108.56',
+                'Origin': 'http://www.kawa.net',
+                'Referer': 'http://www.kawa.net/works/ajax/romanize/japanese.html',
+            }
 
-data = {
-    'mode': 'japanese',
-    'q': tts_word,
-}
+            data = {
+                'mode': 'japanese',
+                'q': tts_word,
+            }
 
-response = requests.post('http://www.kawa.net/works/ajax/romanize/romanize.cgi', headers=headers, data=data, verify=False)
-bs = BeautifulSoup(response.text, 'lxml')
-span_list = bs.find_all('span')
-audio_hidden = ''
-romaji_mark = '<div>\n'
+            response = requests.post('http://www.kawa.net/works/ajax/romanize/romanize.cgi', headers=headers, data=data, verify=False)
+            bs = BeautifulSoup(response.text, 'lxml')
+            span_list = bs.find_all('span')
+            audio_hidden = ''
+            romaji_mark = '<div>\n'
 
-for span in span_list:
-    audio_hidden += '   <audio id="%s" src="https://dict.youdao.com/dictvoice?audio=%s&le=jp"></audio>\n' % (span.text, span.text)
-    romaji_mark += '  <span><ruby onclick="%s.play()"> \n    <rb><u>%s</u></rb> <rt>%s</rt> \n  </ruby></span>\n' % (span.text, span.text, span['title'])
+            for span in span_list:
+                audio_hidden += '   <audio id="%s" src="https://dict.youdao.com/dictvoice?audio=%s&le=jp"></audio>\n' % (span.text, span.text)
+                romaji_mark += '  <span><ruby onclick="%s.play()"> \n    <rb><u>%s</u></rb> <rt>%s</rt> \n  </ruby></span>\n' % (span.text, span.text, span['title'])
 
-tts_int = '<audio src="https://dict.youdao.com/dictvoice?audio=%s&le=jp" controls></audio>' % tts_word
+            tts_int = '<audio src="https://dict.youdao.com/dictvoice?audio=%s&le=jp" controls></audio>' % tts_word
 
-tts_click = audio_hidden + romaji_mark + "</div>\n" + tts_int
+            tts_click = audio_hidden + romaji_mark + "</div>\n" + tts_int
 
-print(tts_click)
+            print(tts_click)
 
 
    
