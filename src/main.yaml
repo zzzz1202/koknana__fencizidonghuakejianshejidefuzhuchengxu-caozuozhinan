@@ -143,7 +143,7 @@ $schema: Dialog
             </button>
             
             <p id="文字出力"><em>点击预览 查看效果</em></p>
-          </div>
+            </div>
 
     - 发言:
         谁: 若木娘
