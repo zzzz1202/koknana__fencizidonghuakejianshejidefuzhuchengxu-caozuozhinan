@@ -123,5 +123,5 @@ $schema: Dialog
             df_parsed.rename(columns=columns, inplace = True)
             display(HTML(df_parsed[[i for i in columns.values()]].to_html()))
 
-        -    
+        -     
            
