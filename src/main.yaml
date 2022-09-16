@@ -139,7 +139,7 @@ $schema: Dialog
           - ***若使用手机端，推荐打开横屏模式*** 
             import requests
               import pandas as pd
-          from IPython.display import display, HTML
+           from IPython.display import display, HTML
           #你可以把下方示例句改为你想要分析的日语文本
           txt = 'すみませんが、きょうはなんようびですか。'
 
