@@ -207,7 +207,8 @@ $schema: Dialog
 
             print(tts_click)
 
-            - | 下面是【示例2】的html源码(jpmarumaru)
+            - |
+             下面是【示例2】的html源码(jpmarumaru)
             
             - |
             ```html
