@@ -1,1 +1,21 @@
 $schema: Dialog
+
+对话:
+  标题: 分词自动化课件设计的辅助程序-操作指南
+  大纲列表:
+    - 标题: 1. 分词自动化课件设计的辅助程序-操作指南
+      等级: 1
+    - 标题: 2. 利用课灵沙盒功能运行分词代码
+      等级: 1
+    - 标题: 3.  操作详解
+      等级: 1
+    - 标题: 4.  小测试 
+      等级: 1
+  人物列表:
+    - 姓名:若木娘
+      地址:https://static.cleword.cn/uploads/e582cfb7/Dr93-x2AEwsAb1vMJQPpF.webp.png
+    - 姓名:若木小AI
+      地址:https://static.cleword.cn/uploads/56f2bf03/7lFeNnjDCmSVJoGvRVyGD.webp.jfif
+    - 姓名:我
+      方向:right
+      地址:https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
