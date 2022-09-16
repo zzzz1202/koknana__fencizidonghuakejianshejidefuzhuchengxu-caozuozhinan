@@ -133,7 +133,7 @@ $schema: Dialog
         谁: 若木娘
         说:
           - |
-                      
+            <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="请输入语种：日本語" value=""/>                      
 
     - 发言:
         谁: 若木娘
