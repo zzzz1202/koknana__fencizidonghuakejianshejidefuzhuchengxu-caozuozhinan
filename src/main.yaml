@@ -55,8 +55,8 @@ $schema: Dialog
         - |
           ```html
           ### 示例: 
-          ##（假名、罗马音标注，音频）
-          -***为了更好的效果，请使用电脑端学习***
+          （假名、罗马音标注，音频）
+          - ***为了更好的效果，请使用电脑端学习***
           - ***若使用手机端，推荐打开横屏模式***
           
           <audio id="日本語" src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2"></audio>
