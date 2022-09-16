@@ -343,7 +343,7 @@ $schema: Dialog
 
     - 沙盒: 
         代码: |
-        from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup
 import requests
 
 tr_embed = ''
