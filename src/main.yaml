@@ -133,7 +133,7 @@ $schema: Dialog
         谁: 若木娘
         说:
         - |
-          <textarea rows="4" cols="50">
+          <textarea id="文字入力" name="日本語" lang="jp" placeholder="将HTML输入此处" value="" rows="4" cols="50">
           </textarea>
           <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="将HTML输入此处" value=""/>     
            <div>
