@@ -343,4 +343,78 @@ $schema: Dialog
 
     - 沙盒: 
         代码: |
-        
+        from bs4 import BeautifulSoup
+import requests
+
+tr_embed = ''
+
+def get_kana_ruby(word):
+    # 保留headers，防止被网站认成机器人，导致数据获取失败
+    headers = {'Referer': 'https://www.jpmarumaru.com/tw/toolKanjiFurigana.html'}
+    data = {'Text': word}
+    response = requests.post('https://www.jpmarumaru.com/tw/api/json_KanjiFurigana.asp', headers=headers, data=data)
+    return response.text
+
+def get_roman_ruby(word):
+    roman_url = 'https://www.jcinfo.net/zh-hans/tools/ja-roman'
+    res = requests.get(roman_url)
+    cookies = res.cookies
+
+    xsrf_token = cookies['XSRF-TOKEN']
+    jcinfonet_session = cookies['jcinfonet_session']
+
+    bs = BeautifulSoup(res.text, 'html.parser')
+    # 不可使用【bs.find('meta',name='xxx')】
+    data_token = bs.find(attrs={"name":"csrf-token"})['content']
+
+    ### 上面是网页登录密钥的获取，下面进行假名标注的获取 ###
+
+    cookies = {'XSRF-TOKEN': xsrf_token, 'jcinfonet_session': jcinfonet_session}
+    data = {'_token': data_token, 'text': word}
+    response = requests.post(roman_url, cookies=cookies, data=data)
+
+    bs = BeautifulSoup(response.text, 'html.parser')
+    bs_ruby = bs.find('div', class_="_result _result-ruby my-5 p-2").find('div')
+    bs_span_list = bs_ruby.find_all('span')
+    span_str = '\n'
+    for i in bs_span_list:
+        span_str += str(i) + '\n'
+    return span_str
+
+while True:
+    word = input('请输入你要嵌入表格的日语单词/句子：\n(输入框留空并enter则终止循环)')
+
+    if word == '':
+        break
+    else:
+        trans = input('请输入日语「%s」的中文意思：\n(输入框留空并enter则终止循环)' % word)
+        audio_url = 'https://dict.youdao.com/dictvoice?audio=%s&le=jap&type=2' % word
+
+        tr_embed += '''
+            <tr>
+                <td>{kana_ruby}</td>
+                <td align="middle"><div>{roman_ruby}</div></td>
+                <td align="middle"><div>{trans}</div></td>
+                <td><audio src="{audio_url}"  controls/></td>
+            </tr>
+        '''.format(kana_ruby=get_kana_ruby(word), roman_ruby=get_roman_ruby(word), trans=trans, audio_url=audio_url)
+
+html = '''
+- （假名、罗马音标注，音频）
+- ***为了更好的效果，请使用电脑端学习***
+- ***若使用手机端，推荐打开横屏模式***
+
+<table>
+    <tr>
+        <td><strong>假名标注</strong></td>
+        <td><strong>罗马音标注</strong></td>
+        <td><strong>中文含义</strong></td>
+        <td align="center"><strong>音频</strong></td>
+    </tr>
+%s
+</table>
+''' % tr_embed
+
+print(html)
+#【下面的<span>标签注意缩进】
+
