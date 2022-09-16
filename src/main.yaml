@@ -40,11 +40,11 @@ $schema: Dialog
 
           <b>罗马音标注（romaji）：</b>
             <div>
-              <ruby onclick="日本語.play()"><rb><u>日本語</u></rb><rt style="color:red">ni ho n go</rt></ruby>
-              <ruby onclick="が.play()"> <rb><u>が</u></rb> <rt>ga</rt> </ruby>
-              <ruby onclick="上手.play()"><rb><u>上手</u></rb><rt style="color:red">jo u zu</rt></ruby>
-              <ruby onclick="に.play()"> <rb><u>に</u></rb> <rt>ni</rt> </ruby>
-              <ruby onclick="なりたい.play()"> <rb><u>なりたい</u></rb> <rt>na ri ta i　</rt> </ruby>
-            </div>
+                <ruby onclick="日本語.play()"><rb><u>日本語</u></rb><rt style="color:red">ni ho n go</rt></ruby>
+                <ruby onclick="が.play()"> <rb><u>が</u></rb> <rt>ga</rt> </ruby>
+                <ruby onclick="上手.play()"><rb><u>上手</u></rb><rt style="color:red">jo u zu</rt></ruby>
+                <ruby onclick="に.play()"> <rb><u>に</u></rb> <rt>ni</rt> </ruby>
+                <ruby onclick="なりたい.play()"> <rb><u>なりたい</u></rb> <rt>na ri ta i　</rt> </ruby>
+              </div>
 
 <audio src="https://dict.youdao.com/dictvoice?audio=日本語が上手になりたい&le=jap&type=2" controls/>
