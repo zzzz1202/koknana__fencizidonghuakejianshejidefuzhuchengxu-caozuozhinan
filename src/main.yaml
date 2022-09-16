@@ -210,7 +210,7 @@ $schema: Dialog
         - 发言:
             谁:
             说:
-            - |
+           - |
               下面是【示例2】的html源码(jpmarumaru)
             
             - |
