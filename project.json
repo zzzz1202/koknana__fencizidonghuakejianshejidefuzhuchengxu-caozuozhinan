@@ -1,15 +1,15 @@
 {
-  "input": "src",
+  "name": "分词自动化课件设计的辅助程序-操作指南",
+  "description": "基于「点击文本发音」功能，我们需要进一步将文本的假名标注出来，这个时候就需要用到分词，而分词是较为麻烦的事情，我们开发出了使分词自动化的辅助程序，本教学是对于分词自动化辅助程序的操作详解。",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
   "system": {
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
-  },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "分词自动化课件设计的辅助程序-操作指南",
-  "description": ""
+  }
 }
