@@ -224,7 +224,7 @@ $schema: Dialog
             }
 
             data = {
-                'mode': 'japanese',
+            'mode': 'japanese',
                 'q': tts_word,
             }
 
