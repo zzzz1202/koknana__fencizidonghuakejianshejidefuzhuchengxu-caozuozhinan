@@ -133,7 +133,7 @@ $schema: Dialog
         谁: 若木娘
         说:
         - |
-          <iframe src="demo_iframe.htm" marginheight="50">
+          <iframe srcdoc="<p>Hello world!</p>" src="demo-iframe_srcdoc.htm">
           <textarea id="文字入力" name="日本語" lang="jp" placeholder="将HTML输入此处" value="" rows="5" cols="50">
           </textarea>
           <input type="text"  name="日本語" lang="jp" placeholder="将HTML输入此处" value=""/>     
