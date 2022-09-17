@@ -148,7 +148,7 @@ $schema: Dialog
             </div>
             
             <p id="文字出力"><em>点击预览 查看效果</em></p>
-            </
+            </if
             
 
     - 发言:
