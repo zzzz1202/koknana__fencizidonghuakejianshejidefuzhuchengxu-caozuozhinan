@@ -138,12 +138,12 @@ $schema: Dialog
           </textarea>
           <input type="text"  name="日本語" lang="jp" placeholder="将HTML输入此处" value=""/>     
            <div>
-           
+           <iframe>
            <button onclick="
             var mojiInput = document.getElementById('文字入力');
             var mojiValue = mojiInput.value;
             document.getElementById('文字出力').innerHTML = mojiValue;">
-            <iframe>预览</iframe>
+            预览</iframe>
             </button>
             
             </div>
